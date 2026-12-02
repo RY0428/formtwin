@@ -22,3 +22,7 @@ Keep the deployed builds and package unchanged until judging ends (requirements.
 (2026-11-30 14:00 PT) are not judged.
 
 Open items: contest Q1/Q2 final answers (edit the text before the deadline if they arrive).
+
+2026-12-02: submission period closed (2026-12-01 07:00 JST) with the project submitted; the entry is final. Judging
+2026-12-11 02:00 – 12-17 07:00 JST, winners 2026-12-22 05:00 JST. Until 12-17: no redeploy, keep both URLs, the public
+repository, the unlisted video and the Firebase project (App Check, AI Logic quota) running.
