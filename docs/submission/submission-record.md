@@ -34,3 +34,6 @@ Grand Prize Spare Key; 1st Runner Up Afterlist; 2nd Runner Up lowercase; Best iO
 App Panel: Point, ask, press.; Best Web/Chrome App Tiza. No honorable mentions were listed. Scores or judge feedback
 were not published in the update. Devpost asks participants to answer its survey.
 Judging has ended, so the keep-alive rule above no longer applies; what to keep running is the developer's decision.
+2026-12-22: developer decided to keep everything running after judging (both hosted apps, public repository,
+unlisted video, Firebase project) as a portfolio piece. App Check stays enforced on the public origin; per-user RPM
+limit 10 unchanged.
