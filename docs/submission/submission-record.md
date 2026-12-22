@@ -26,3 +26,11 @@ Open items: contest Q1/Q2 final answers (edit the text before the deadline if th
 2026-12-02: submission period closed (2026-12-01 07:00 JST) with the project submitted; the entry is final. Judging
 2026-12-11 02:00 – 12-17 07:00 JST, winners 2026-12-22 05:00 JST. Until 12-17: no redeploy, keep both URLs, the public
 repository, the unlisted video and the Firebase project (App Check, AI Logic quota) running.
+
+## Result (2026-12-22)
+Winners announced on Devpost ("And the winner is", update 47300; text pasted by the developer — the page refuses
+automated fetches). 6,648 participants from 128 countries. FormTwin is **not among the listed winners**:
+Grand Prize Spare Key; 1st Runner Up Afterlist; 2nd Runner Up lowercase; Best iOS App Point Last Seen; Best Android
+App Panel: Point, ask, press.; Best Web/Chrome App Tiza. No honorable mentions were listed. Scores or judge feedback
+were not published in the update. Devpost asks participants to answer its survey.
+Judging has ended, so the keep-alive rule above no longer applies; what to keep running is the developer's decision.
